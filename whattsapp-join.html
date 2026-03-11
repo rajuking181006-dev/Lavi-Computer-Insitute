@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join WhatsApp Group | Lavi Computer Institute</title>
+  <link rel="stylesheet" href="whattsapp-join.css" />
+</head>
+<body>
+
+  <header>
+  <nav>
+    <div class="container nav-wrapper">
+      <div class="logo-text">Lavi <span>Computer</span></div>
+
+      <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="our courses.html">Courses</a>
+        <a href="admission.html">Admission</a>
+        <a href="index.html#resources">Resources</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+
+      <div class="nav-button">
+        <a href="admission.html" class="primary-btn">Admission Form</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+  <section class="wa-join-section">
+    <div class="container">
+      <div class="wa-join-card">
+        <h1>Join Our WhatsApp Group</h1>
+        <p>
+          Enter your basic details to continue and join the official
+          Lavi Computer Institute WhatsApp group.
+        </p>
+
+        <form id="waJoinForm" class="wa-join-form">
+          <div class="form-group">
+            <label for="studentName">Student Name</label>
+            <input type="text" id="studentName" placeholder="Enter your full name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="studentMobile">Mobile Number</label>
+            <input type="tel" id="studentMobile" placeholder="Enter your mobile number" required>
+          </div>
+
+          <button type="submit" class="join-btn">Continue to Join Group</button>
+        </form>
+
+        <p class="wa-note">
+          By continuing, you will be redirected to the official WhatsApp group invite link.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    document.getElementById("waJoinForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const name = document.getElementById("studentName").value.trim();
+      const mobile = document.getElementById("studentMobile").value.trim();
+
+      if (name === "" || mobile === "") {
+        alert("Please fill in all details.");
+        return;
+      }
+
+      const groupLink = "https://chat.whatsapp.com/CEIibQamaCsEu8F8sjGbFR";
+
+      window.location.href = groupLink;
+    });
+  </script>
+
+</body>
+</html>
